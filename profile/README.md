@@ -30,7 +30,7 @@ To send JSON over HTTPS instead, use the [HTTP API](https://mailway.net/docs/api
 
 ## Status
 
-Mailway is in private beta, and we onboard teams one at a time. [Join the waitlist](https://mailway.net/#waitlist) and we'll email your invite, or [see the demo](https://mailway.net/demo) first.
+Mailway is open to everyone. [Create an account](https://console.mailway.net/register), or [see the demo](https://mailway.net/demo) first.
 
 ## Links
 
