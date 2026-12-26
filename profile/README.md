@@ -25,13 +25,30 @@ SMTP_ENCRYPTION=tls   # STARTTLS
 
 To send JSON over HTTPS instead, use the [HTTP API](https://mailway.net/docs/api/send) with an API key.
 
+### Laravel and Symfony
+
+Mailway's PHP package, [`mailway/mailway-mailer`](https://github.com/mailway/mailway-mailer), lets Laravel and Symfony Mailer send through Mailway's HTTP API. It also verifies Mailway's signed webhooks.
+
+```bash
+composer require mailway/mailway-mailer -W
+```
+
+In Laravel 11 or later, create an API key for your project in the console, then set two lines in `.env`:
+
+```ini
+MAIL_MAILER=mailway
+MAILWAY_API_KEY=mw_live_…
+```
+
+For Symfony and the send options, see [Laravel and Symfony](https://mailway.net/docs/laravel-symfony) in the docs. The webhook setup is in the [package's README](https://github.com/mailway/mailway-mailer#webhooks).
+
 ## Status
 
 Mailway is open to everyone. [Create an account](https://console.mailway.net/register), or [see the demo](https://mailway.net/demo) first.
 
 ## Links
 
-- [Documentation](https://mailway.net/docs) and the [SMTP quickstart](https://mailway.net/docs/quickstart)
+- [Documentation](https://mailway.net/docs), the [SMTP quickstart](https://mailway.net/docs/quickstart), and the [Laravel and Symfony](https://mailway.net/docs/laravel-symfony) page
 - [Trust and security](https://mailway.net/trust): where Mailway runs, and its sub-processors
 - [Service status](https://status.mailway.net)
 - Questions: [hello@mailway.net](mailto:hello@mailway.net)
